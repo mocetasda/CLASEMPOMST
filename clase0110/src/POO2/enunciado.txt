@@ -1,0 +1,9 @@
+crea una clase llamada contador que contenga un único atributo entero llamado cont.
+La clase tendrá los siguientes constructores:
+Constructor por defecto
+Constructor con parámetros para inicializar el contador con un valor no negaotivo. Si el valor inicial que se recibe es negativo el contador tomará el valor cero como valor inicial.
+Constructor copia.
+Ademas métodos getter y setter, la clase contendrá los métodos:
+incrementar: incrementar el contador en una unidad.
+decrementar: decrementar el contador en una unidad. El contador nunca podra tener un valor negativo.
+Una vez creada la clase, escribe el metodo main para probar la clase.
